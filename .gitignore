@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.so
+
+# VS Code project settings
+.vscode/
+
+# Virtual environments (uv or manual)
+.venv/
+venv/
+
+# uv package manager lockfile (optional)
+uv.lock
+
+# macOS artifacts
+.DS_Store
+
+# dotenv or local config
+.env
+
+# Logs and debug
+*.log
+*.coverage
+.coverage.*
+
+# Tests and cache
+.pytest_cache/
+.cache/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Notebooks and checkpoints
+.ipynb_checkpoints/
+
+# Ignore personal Jupyter or dev files
+*.ipynb
